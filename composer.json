@@ -1,0 +1,72 @@
+{
+    "name": "coinlore/coinlore-crypto-api",
+    "description": "Free cryptocurrency API for PHP. Live crypto prices, historical OHLCV, market data, technical analysis and forecasts. No API key required.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "crypto",
+        "cryptocurrency",
+        "crypto-api",
+        "cryptocurrency-api",
+        "free-crypto-api",
+        "bitcoin",
+        "ethereum",
+        "crypto-prices",
+        "market-data",
+        "financial-data",
+        "ohlcv",
+        "historical-data",
+        "technical-analysis",
+        "price-prediction",
+        "crypto-screener",
+        "php",
+        "laravel",
+        "coinlore",
+        "trading",
+        "altcoins"
+    ],
+    "homepage": "https://www.coinlore.com/cryptocurrency-data-api",
+    "authors": [
+        {
+            "name": "CoinLore",
+            "homepage": "https://www.coinlore.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/coinlore/coinlore-crypto-api-php/issues",
+        "source": "https://github.com/coinlore/coinlore-crypto-api-php",
+        "docs": "https://www.coinlore.com/cryptocurrency-data-api"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5 || ^11.5 || ^12.5 || ^13.0"
+    },
+    "suggest": {
+        "ext-curl": "Used for requests when installed, with gzip. Without it the SDK uses PHP streams (needs allow_url_fopen and ext-openssl)."
+    },
+    "autoload": {
+        "psr-4": {
+            "Coinlore\\CryptoApi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Coinlore\\CryptoApi\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testsuite unit",
+        "test:live": [
+            "@putenv COINLORE_LIVE=1",
+            "phpunit --testsuite live"
+        ],
+        "analyse": "phpstan analyse"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
