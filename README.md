@@ -11,7 +11,7 @@
 
 The official PHP SDK for the free [CoinLore Cryptocurrency API](https://www.coinlore.com/cryptocurrency-data-api) (v2). Access live cryptocurrency prices, historical market data, market capitalization, trading volume and advanced crypto analytics for 15,000+ cryptocurrencies, from plain PHP, Laravel, Symfony or WordPress.
 
-[API documentation](https://www.coinlore.com/cryptocurrency-data-api) · [CoinLore website](https://www.coinlore.com) · [Changelog](https://github.com/coinlore/coinlore-crypto-api-php/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/coinlore/coinlore-crypto-api-php/issues)
+[API documentation](https://www.coinlore.com/cryptocurrency-data-api) · [MCP server for AI assistants](https://www.coinlore.com/crypto-mcp-server) · [CoinLore website](https://www.coinlore.com) · [Changelog](https://github.com/coinlore/coinlore-crypto-api-php/blob/main/CHANGELOG.md) · [Report an issue](https://github.com/coinlore/coinlore-crypto-api-php/issues)
 
 ## Installation
 
@@ -93,6 +93,16 @@ bcmul($quote['price_usd'], '0.25', 8);           // "12069.38776315"
 - Telegram and Discord crypto bots
 - Cryptocurrency screeners and market research tools
 - Scheduled jobs that store market data in your own database
+
+## AI assistants (MCP)
+
+Working with an AI assistant or agent instead of code? The free [CoinLore MCP server](https://www.coinlore.com/crypto-mcp-server) connects Claude, Cursor, VS Code and other Model Context Protocol clients to the same market data, with 27 read-only tools and no API key. Add this server URL to your client:
+
+```
+https://mcp.coinlore.com/mcp
+```
+
+See the [MCP server documentation](https://www.coinlore.com/crypto-mcp-server) for setup in each client.
 
 ## Examples
 
