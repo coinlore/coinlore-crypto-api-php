@@ -229,11 +229,14 @@ The public API has no monthly request quotas. Fair-use and rate limits may apply
 
 ```php
 $client = new Coinlore(
+    baseUrl: 'https://api.coinlore.net',  // the default
     timeout: 10.0,           // seconds per request
     maxRetries: 2,           // 0 disables retries
     userAgent: 'my-app/1.0',
 );
 ```
+
+Requests go to the official API host, `https://api.coinlore.net`. Change `baseUrl` only to route requests through your own proxy or mirror.
 
 Requests go through ext-curl when it is installed, and through PHP's HTTP streams otherwise, which need `allow_url_fopen` and ext-openssl. To use another HTTP client, such as a framework's client or a PSR-18 client, pass `transport:` an implementation of `Coinlore\CryptoApi\Http\TransportInterface`.
 
